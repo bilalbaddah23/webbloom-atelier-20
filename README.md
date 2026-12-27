@@ -1,6 +1,6 @@
 # Web Bloom · Atelier 20
 
-Twenty independent storefront concepts for Lebanese businesses. These demos use original illustrative product cards. The product pages link directly to the source posts for real photos. The illustrations are symbolic and do not assert details of fit or inventory. They do not represent live inventory, take payments or confirm bookings. Each inquiry opens a contact channel for the visitor to review and send.
+Twenty independent storefront concepts for Lebanese businesses. These demos show products from public Instagram posts. They do not represent live inventory, take payments or confirm bookings. Each inquiry opens a contact channel for the visitor to review and send.
 
 ## View locally
 

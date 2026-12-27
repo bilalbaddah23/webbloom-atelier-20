@@ -205,5 +205,3 @@ footer{display:flex;flex-direction:column;padding:36px var(--g) 20px;gap:24px}.s
 }
 body.home.s5 .visual .f0 img{object-position:50% 5%}
 body.home.s1 .visual .f0 img{object-position:50% 17%}
-
-body.home .visual .frame img,.photo img{object-fit:contain;object-position:center;background:var(--tint)}

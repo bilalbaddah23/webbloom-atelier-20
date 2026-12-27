@@ -40,7 +40,7 @@ all('[data-shift]').forEach(b=>b.onclick=()=>{
  slide=(slide+Number(b.dataset.shift)+products.length)%products.length;
  all('[data-slide]').forEach(a=>{
   const p=products[(slide+Number(a.dataset.slide))%products.length],image=$('img',a),path='images/'+p.id;
-  a.href=p.url;image.removeAttribute('srcset');image.src=path+'.svg';image.alt=p.title;
+  a.href=p.url;image.removeAttribute('srcset');image.src=path+(a.dataset.slide==='0'?'-lg.webp':'-sm.webp');image.alt=p.title;
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)image.animate([{opacity:.4,transform:'scale(1.03)'},{opacity:1,transform:'scale(1)'}],{duration:360})
  });
  $('[data-feature]').href=products[slide].url;$('[data-feature]').textContent=products[slide].title;
@@ -70,7 +70,7 @@ function renderBag(){
  for(const id of ids){
   const p=find(id),row=create('div','');row.className='item';
   const link=create('a','');link.href=p.url;
-  const img=new Image();img.src='images/'+id+'.svg';img.alt=p.title;link.append(img);
+  const img=new Image();img.src='images/'+id+'-sm.webp';img.alt=p.title;link.append(img);
   const title=create('a',p.title);title.href=p.url;
   const info=create('div',''),qty=create('div','');qty.className='quantity';
   const control=(label,txt,doIt)=>{const b=create('button',txt);b.setAttribute('aria-label',label+' '+p.title);b.onclick=()=>{doIt();sync()};return b};
